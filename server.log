@@ -1,0 +1,915 @@
+::1 - - [26/Apr/2026 10:45:43] code 404, message File not found
+::1 - - [26/Apr/2026 10:45:43] "GET /a HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 10:45:43] code 404, message File not found
+::1 - - [26/Apr/2026 10:45:43] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 10:45:45] code 404, message File not found
+::1 - - [26/Apr/2026 10:45:45] "GET /a HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 10:45:46] code 404, message File not found
+::1 - - [26/Apr/2026 10:45:46] "GET /a HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 10:45:46] code 404, message File not found
+::1 - - [26/Apr/2026 10:45:46] "GET /a HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 10:45:55] "GET / HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:45:55] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:45:55] "GET /app.js?v=20260426_hotfix_auth1 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:45:55] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:45:55] "GET /videos/irrigation.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:45:55] "GET /videos/harvesting.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:45:55] "GET /videos/spraying.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:45:55] "GET /videos/transport.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:45:55] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:45:55] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:45:55] "GET /videos/horticulture.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 50115, 0, 0)
+----------------------------------------
+Exception occurred during processing of request from ('::1', 50120, 0, 0)
+::1 - - [26/Apr/2026 10:45:55] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:45:55] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('::1', 50125, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('::1', 50126, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 10:46:09] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 10:46:09] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:02:43] "GET / HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:02:43] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:02:43] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 50455, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 11:03:10] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:05:35] code 404, message File not found
+::1 - - [26/Apr/2026 11:05:35] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 11:10:24] code 404, message File not found
+::1 - - [26/Apr/2026 11:10:24] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 11:10:39] "GET / HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] code 404, message File not found
+::1 - - [26/Apr/2026 11:10:39] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 11:10:39] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 51809, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/harvesting.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/irrigation.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/spraying.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/transport.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 51814, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/horticulture.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/harvesting.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 51822, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 51823, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/harvesting.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:10:39] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 51826, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('::1', 51827, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 11:10:40] code 404, message File not found
+::1 - - [26/Apr/2026 11:10:40] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 11:11:03] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:11:03] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:17:08] "GET / HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:17:08] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:17:08] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 11:17:08] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 51980, 0, 0)
+----------------------------------------
+Exception occurred during processing of request from ('::1', 51981, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+----------------------------------------
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 11:17:29] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 12:32:35] "GET /videos/landprep.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 12:32:35] "GET /videos/harvesting.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 12:32:35] "GET /videos/sowing.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 12:32:38] "GET /videos/drone.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 12:32:48] "GET /videos/irrigation.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 12:32:48] "GET /videos/transport.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 12:32:48] "GET /videos/horticulture.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 12:32:48] "GET /videos/spraying.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 13:59:46] "GET / HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 13:59:46] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 13:59:46] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 13:59:46] "GET /videos/landprep.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 13:59:46] "GET /videos/harvesting.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 13:59:46] "GET /videos/spraying.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 13:59:46] "GET /videos/irrigation.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 13:59:46] "GET /videos/drone.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 13:59:46] "GET /videos/transport.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 13:59:47] "GET /videos/sowing.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 13:59:47] "GET /videos/horticulture.mp4 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 13:59:47] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 13:59:48] code 404, message File not found
+::1 - - [26/Apr/2026 13:59:48] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 13:59:49] code 404, message File not found
+::1 - - [26/Apr/2026 13:59:49] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:00:26] "GET / HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:00:26] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:00:26] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:00:26] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:00:26] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:00:28] code 404, message File not found
+::1 - - [26/Apr/2026 14:00:28] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:00:59] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:02:33] "GET / HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:02:33] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:02:33] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:02:33] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:02:33] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:02:36] code 404, message File not found
+::1 - - [26/Apr/2026 14:02:36] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:04:47] code 404, message File not found
+::1 - - [26/Apr/2026 14:04:47] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:08:24] "GET / HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:08:24] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:08:24] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:08:24] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:08:24] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:08:24] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:08:24] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:08:26] code 404, message File not found
+::1 - - [26/Apr/2026 14:08:26] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:10:17] code 404, message File not found
+::1 - - [26/Apr/2026 14:10:17] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:15:35] "GET / HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:15:35] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:15:35] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 14:15:35] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:15:35] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:15:38] code 404, message File not found
+::1 - - [26/Apr/2026 14:15:38] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:15:47] code 404, message File not found
+::1 - - [26/Apr/2026 14:15:47] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:21:17] code 404, message File not found
+::1 - - [26/Apr/2026 14:21:17] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:26:47] code 404, message File not found
+::1 - - [26/Apr/2026 14:26:47] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:32:17] code 404, message File not found
+::1 - - [26/Apr/2026 14:32:17] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:37:47] code 404, message File not found
+::1 - - [26/Apr/2026 14:37:47] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:43:17] code 404, message File not found
+::1 - - [26/Apr/2026 14:43:17] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:48:47] code 404, message File not found
+::1 - - [26/Apr/2026 14:48:47] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:50:39] "GET / HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:50:39] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:50:39] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:50:39] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:50:39] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 14:50:41] code 404, message File not found
+::1 - - [26/Apr/2026 14:50:41] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:54:17] code 404, message File not found
+::1 - - [26/Apr/2026 14:54:17] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 14:59:47] code 404, message File not found
+::1 - - [26/Apr/2026 14:59:47] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:01:08] "GET / HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:01:08] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 15:01:08] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:01:08] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:01:08] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:01:08] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:01:08] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:01:10] code 404, message File not found
+::1 - - [26/Apr/2026 15:01:10] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:05:17] code 404, message File not found
+::1 - - [26/Apr/2026 15:05:17] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:09:00] "GET / HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:09:00] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 15:09:00] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 15:09:00] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:09:00] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:09:03] code 404, message File not found
+::1 - - [26/Apr/2026 15:09:03] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:10:47] code 404, message File not found
+::1 - - [26/Apr/2026 15:10:47] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:11:05] "GET / HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/spraying.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/transport.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/harvesting.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/irrigation.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/horticulture.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 56910, 0, 0)
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/harvesting.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('::1', 56912, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/harvesting.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 56916, 0, 0)
+Traceback (most recent call last):
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('::1', 56917, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+::1 - - [26/Apr/2026 15:11:05] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('::1', 56920, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('::1', 56921, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 15:11:05] code 404, message File not found
+::1 - - [26/Apr/2026 15:11:05] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:11:22] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:11:22] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:16:17] code 404, message File not found
+::1 - - [26/Apr/2026 15:16:17] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:21:47] code 404, message File not found
+::1 - - [26/Apr/2026 15:21:47] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:21:53] "GET / HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 15:21:53] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 304 -
+::1 - - [26/Apr/2026 15:21:53] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:21:53] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:21:53] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:21:56] code 404, message File not found
+::1 - - [26/Apr/2026 15:21:56] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:23:25] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:23:25] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:23:27] code 404, message File not found
+::1 - - [26/Apr/2026 15:23:27] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:27:17] code 404, message File not found
+::1 - - [26/Apr/2026 15:27:17] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:32:47] code 404, message File not found
+::1 - - [26/Apr/2026 15:32:47] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:38:17] code 404, message File not found
+::1 - - [26/Apr/2026 15:38:17] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:39:23] "GET / HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /style.css?v=20260426_hotfix_upload HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /app.js?v=20260426_hotfix_auth2 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/transport.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/spraying.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/harvesting.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/irrigation.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/horticulture.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 57293, 0, 0)
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/harvesting.mp4 HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('::1', 57298, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/harvesting.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 57302, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 15:39:23] "GET /videos/sowing.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('::1', 57303, 0, 0)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+----------------------------------------
+Exception occurred during processing of request from ('::1', 57306, 0, 0)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Traceback (most recent call last):
+Exception occurred during processing of request from ('::1', 57307, 0, 0)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+Traceback (most recent call last):
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+----------------------------------------
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+::1 - - [26/Apr/2026 15:39:24] code 404, message File not found
+::1 - - [26/Apr/2026 15:39:24] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:39:52] "GET /videos/landprep.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:39:52] "GET /videos/drone.mp4 HTTP/1.1" 200 -
+::1 - - [26/Apr/2026 15:43:47] code 404, message File not found
+::1 - - [26/Apr/2026 15:43:47] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:49:18] code 404, message File not found
+::1 - - [26/Apr/2026 15:49:18] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 15:54:48] code 404, message File not found
+::1 - - [26/Apr/2026 15:54:48] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 16:01:32] code 404, message File not found
+::1 - - [26/Apr/2026 16:01:32] "GET /service-worker.js HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:11:20] code 404, message File not found
+::1 - - [26/Apr/2026 19:11:20] "GET /videos/drone.mp4 HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:11:20] code 404, message File not found
+::1 - - [26/Apr/2026 19:11:20] "GET /videos/harvesting.mp4 HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:11:20] code 404, message File not found
+::1 - - [26/Apr/2026 19:11:20] "GET /videos/landprep.mp4 HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:11:20] code 404, message File not found
+::1 - - [26/Apr/2026 19:11:20] "GET /videos/sowing.mp4 HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:11:20] code 404, message File not found
+::1 - - [26/Apr/2026 19:11:20] "GET /videos/harvesting.mp4 HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:11:20] code 404, message File not found
+::1 - - [26/Apr/2026 19:11:20] "GET /videos/landprep.mp4 HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:11:20] code 404, message File not found
+::1 - - [26/Apr/2026 19:11:20] "GET /videos/sowing.mp4 HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:11:20] code 404, message File not found
+::1 - - [26/Apr/2026 19:11:20] "GET /videos/irrigation.mp4 HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:16:02] code 404, message File not found
+::1 - - [26/Apr/2026 19:16:02] "GET /videos/landprep.mp4 HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:16:02] code 404, message File not found
+::1 - - [26/Apr/2026 19:16:02] "GET /videos/spraying.mp4 HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:16:03] code 404, message File not found
+::1 - - [26/Apr/2026 19:16:03] "GET /videos/horticulture.mp4 HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:16:41] code 404, message File not found
+::1 - - [26/Apr/2026 19:16:41] "GET / HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:16:41] code 404, message File not found
+::1 - - [26/Apr/2026 19:16:41] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:16:43] code 404, message File not found
+::1 - - [26/Apr/2026 19:16:43] "GET / HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:16:43] code 404, message File not found
+::1 - - [26/Apr/2026 19:16:43] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:17:39] code 404, message File not found
+::1 - - [26/Apr/2026 19:17:39] "GET /frontend/web/ HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:17:39] code 404, message File not found
+::1 - - [26/Apr/2026 19:17:39] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:17:39] code 404, message File not found
+::1 - - [26/Apr/2026 19:17:39] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:17:39] code 404, message File not found
+::1 - - [26/Apr/2026 19:17:39] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:23:26] code 404, message File not found
+::1 - - [26/Apr/2026 19:23:26] "GET /frontend/web/ HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:23:28] code 404, message File not found
+::1 - - [26/Apr/2026 19:23:28] "GET /frontend/web/ HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:23:28] code 404, message File not found
+::1 - - [26/Apr/2026 19:23:28] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:23:30] code 404, message File not found
+::1 - - [26/Apr/2026 19:23:30] "GET /frontend/web/ HTTP/1.1" 404 -
+::1 - - [26/Apr/2026 19:23:30] code 404, message File not found
+::1 - - [26/Apr/2026 19:23:30] "GET /favicon.ico HTTP/1.1" 404 -

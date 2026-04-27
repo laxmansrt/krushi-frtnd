@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>KrishiRent AI — Farm Equipment Rental</title>
+  <meta name="description" content="Peer-to-peer agricultural equipment rental platform for South Indian farmers. Google AI Solutions Hackathon 2026.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Fraunces:wght@700&family=JetBrains+Mono:wght@400&family=Plus+Jakarta+Sans:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20260426_hotfix_upload">
+</head>
+<body>
+  <div class="phone-frame">
+    <div class="phone-notch"></div>
+    <div id="app" class="app-container">
+
+      <!-- ═══════════════════════════ -->
+      <!-- SCREEN 1: LANGUAGE SELECT   -->
+      <!-- ═══════════════════════════ -->
+      <div id="screen-language" class="screen active">
+        <div class="screen-content language-screen">
+          <div class="lang-header">
+            <div class="app-icon-large">
+              <span class="material-icons-round">agriculture</span>
+            </div>
+            <h1 class="app-title-gold">KRISHIRENT AI</h1>
+            <p class="subtitle">Choose your language</p>
+          </div>
+          <div class="lang-list" id="langList">
+            <button class="lang-option" data-lang="kannada" id="lang-kannada">
+              <div class="lang-icon">ಕ</div>
+              <div class="lang-text"><span class="lang-name">ಕನ್ನಡ</span><span class="lang-english">Kannada</span></div>
+              <span class="material-icons-round lang-check">check_circle</span>
+            </button>
+            <button class="lang-option" data-lang="tamil" id="lang-tamil">
+              <div class="lang-icon">த</div>
+              <div class="lang-text"><span class="lang-name">தமிழ்</span><span class="lang-english">Tamil</span></div>
+              <span class="material-icons-round lang-check">check_circle</span>
+            </button>
+            <button class="lang-option" data-lang="telugu" id="lang-telugu">
+              <div class="lang-icon">తె</div>
+              <div class="lang-text"><span class="lang-name">తెలుగు</span><span class="lang-english">Telugu</span></div>
+              <span class="material-icons-round lang-check">check_circle</span>
+            </button>
+            <button class="lang-option" data-lang="malayalam" id="lang-malayalam">
+              <div class="lang-icon">മ</div>
+              <div class="lang-text"><span class="lang-name">മലയാളം</span><span class="lang-english">Malayalam</span></div>
+              <span class="material-icons-round lang-check">check_circle</span>
+            </button>
+            <button class="lang-option" data-lang="hindi" id="lang-hindi">
+              <div class="lang-icon">हि</div>
+              <div class="lang-text"><span class="lang-name">हिन्दी</span><span class="lang-english">Hindi</span></div>
+              <span class="material-icons-round lang-check">check_circle</span>
+            </button>
+            <button class="lang-option" data-lang="english" id="lang-english">
+              <div class="lang-icon">En</div>
+              <div class="lang-text"><span class="lang-name">English</span><span class="lang-english">English</span></div>
+              <span class="material-icons-round lang-check">check_circle</span>
+            </button>
+          </div>
+          <button class="btn-gold btn-continue" id="btnContinue">Continue</button>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════ -->
+      <!-- SCREEN: LOGIN / AUTH            -->
+      <!-- ═══════════════════════════════ -->
+      <!-- ═══════════════════════════════ -->
+      <!-- SCREEN 1.5: REGISTRATION       -->
+      <!-- ═══════════════════════════════ -->
+      <div id="screen-register" class="screen">
+        <div class="screen-content login-screen">
+          <div class="login-header">
+            <div class="app-icon-large"><span class="material-icons-round">how_to_reg</span></div>
+            <h1 class="app-title-gold">KRISHIRENT AI</h1>
+            <p class="login-subtitle">Create your account</p>
+          </div>
+
+          <div class="glass-card glow upload-fields" style="padding: 24px 20px; gap: 16px;">
+            <div>
+              <label class="input-label">Full Name</label>
+              <input type="text" class="eq-input" id="regName" placeholder="Enter your name" style="margin-top: 6px;">
+            </div>
+
+            <div>
+              <label class="input-label">Phone Number</label>
+              <div style="display:flex; gap:8px; align-items:center; margin-top:6px;">
+                <input type="tel" class="eq-input" id="regPhone" placeholder="+91XXXXXXXXXX" style="flex:1; margin:0;">
+                <button class="btn-gold" id="btnSendOtp" style="padding:10px 14px; font-size:12px; white-space:nowrap; border-radius:10px; min-width:auto;">Send OTP</button>
+              </div>
+              <div id="otpRow" style="display:none; margin-top:10px;">
+                <div style="display:flex; gap:8px; align-items:center;">
+                  <input type="text" class="eq-input" id="regOtp" placeholder="Enter 6-digit OTP" maxlength="6" style="flex:1; margin:0; letter-spacing:4px; text-align:center; font-size:18px;">
+                  <button class="btn-gold" id="btnVerifyOtp" style="padding:10px 14px; font-size:12px; white-space:nowrap; border-radius:10px; min-width:auto;">Verify</button>
+                </div>
+                <p id="otpStatus" style="font-size:12px; color:var(--gold); margin-top:6px; text-align:center;"></p>
+              </div>
+              <div id="phoneVerifiedBadge" style="display:none; margin-top:8px; font-size:12px; color:#34A853; display:flex; align-items:center; gap:4px;">
+                <span class="material-icons-round" style="font-size:16px;">verified</span> Phone Verified
+              </div>
+            </div>
+            <div id="recaptcha-container"></div>
+
+            <div>
+              <label class="input-label">Gmail / Email Address</label>
+              <input type="email" class="eq-input" id="regEmail" placeholder="you@gmail.com" style="margin-top: 6px;">
+            </div>
+
+            <div>
+              <label class="input-label">Password</label>
+              <input type="password" class="eq-input" id="regPassword" placeholder="Minimum 6 characters" style="margin-top: 6px;">
+            </div>
+
+            <button class="btn-gold btn-continue" style="opacity: 1; margin-top: 10px;" id="btnSubmitRegister">
+              Register Account
+            </button>
+            
+            <div style="text-align: center; margin-top: 12px;">
+              <span style="color: var(--text-muted); font-size: 14px;">Already have an account? </span>
+              <span style="color: var(--gold); font-size: 14px; font-weight: 500; cursor: pointer;" id="btnGoToLogin">Login here</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════ -->
+      <!-- SCREEN 2: LOGIN                -->
+      <!-- ═══════════════════════════════ -->
+      <div id="screen-login" class="screen">
+        <div class="screen-content login-screen">
+          <div class="login-header">
+            <div class="app-icon-large"><span class="material-icons-round">agriculture</span></div>
+            <h1 class="app-title-gold">KRISHIRENT AI</h1>
+            <p class="login-subtitle" data-i18n="loginSubtitle">Sign in to continue</p>
+          </div>
+
+          <!-- Google button -->
+          <button class="btn-google" id="btnGoogleLogin">
+            <svg class="google-icon" viewBox="0 0 24 24" width="20" height="20">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+            <span data-i18n="loginGoogle">Continue with Google</span>
+          </button>
+
+          <!-- Facebook button -->
+          <button class="btn-google" id="btnFacebookLogin" style="background:rgba(24,119,242,0.15); border-color:rgba(24,119,242,0.3); margin-top:10px;">
+            <svg viewBox="0 0 24 24" width="20" height="20" style="margin-right:10px;">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" fill="#1877F2"/>
+            </svg>
+            <span>Continue with Facebook</span>
+          </button>
+
+          <!-- Divider -->
+          <div class="login-divider">
+            <span class="divider-line"></span>
+            <span class="divider-text" data-i18n="loginOr">or</span>
+            <span class="divider-line"></span>
+          </div>
+
+          <!-- Password Login section -->
+          <div class="glass-card glow upload-fields" style="padding: 24px 20px; gap: 16px; width: 100%; text-align: left; box-sizing: border-box;">
+            <div>
+              <label class="input-label" style="font-size:13px; color:rgba(255,255,255,0.7);">Phone Number / Email</label>
+              <input type="text" class="eq-input" id="loginUsername" placeholder="Enter phone or email" style="margin-top: 6px;">
+            </div>
+
+            <div>
+              <label class="input-label" style="font-size:13px; color:rgba(255,255,255,0.7);">Password</label>
+              <input type="password" class="eq-input" id="loginPassword" placeholder="Enter your password" style="margin-top: 6px;">
+            </div>
+
+            <button class="btn-gold btn-continue" style="opacity: 1; margin-top: 10px;" id="btnSubmitLogin">
+              Login
+            </button>
+            <div style="text-align:right; margin-top:8px;">
+              <span style="color:var(--gold); font-size:13px; cursor:pointer; opacity:0.85;" id="btnForgotPassword">Forgot Password?</span>
+            </div>
+          </div>
+
+          <p class="login-footer" data-i18n="loginTerms">By continuing, you agree to our Terms of Service</p>
+          
+          <div style="text-align: center; margin-top: 20px;">
+            <span style="color: var(--text-muted); font-size: 14px;">Don't have an account? </span>
+            <span style="color: var(--gold); font-size: 14px; font-weight: 500; cursor: pointer;" id="btnGoToRegister">Register here</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Forgot Password Modal -->
+      <div id="modal-forgot-password" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); z-index:9999; justify-content:center; align-items:center; backdrop-filter:blur(8px);">
+        <div class="glass-card glow" style="padding:28px 24px; max-width:340px; width:90%; text-align:center;">
+          <span class="material-icons-round" style="font-size:48px; color:var(--gold); margin-bottom:12px;">lock_reset</span>
+          <h3 style="color:#fff; font-size:18px; margin-bottom:6px;">Reset Password</h3>
+          <p style="color:rgba(255,255,255,0.6); font-size:13px; margin-bottom:20px;">Enter your registered email. We'll send you a link to reset your password.</p>
+          <input type="email" class="eq-input" id="forgotEmail" placeholder="you@gmail.com" style="margin-bottom:12px; text-align:center;">
+          <p id="forgotStatus" style="font-size:12px; min-height:18px; margin-bottom:12px;"></p>
+          <button class="btn-gold btn-continue" style="opacity:1; margin-bottom:10px;" id="btnSendResetEmail">Send Reset Link</button>
+          <div>
+            <span style="color:rgba(255,255,255,0.5); font-size:13px; cursor:pointer;" id="btnCloseForgot">Cancel</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════ -->
+      <!-- SCREEN 2: HOME / TRIGGER SCROLLER  -->
+      <!-- ═══════════════════════════════════ -->
+      <div id="screen-home" class="screen">
+        <canvas id="wheatCanvas" class="wheat-canvas"></canvas>
+        <div class="star-field" id="starField"></div>
+        <div class="gold-glow" id="goldGlow"></div>
+
+        <div class="home-scroll" id="homeScroll">
+          <div class="trigger-section" data-trigger="hero" id="heroSection">
+            <div class="top-bar">
+              <div class="app-icon-small"><span class="material-icons-round">agriculture</span></div>
+              <span class="app-brand">KRISHIRENT AI</span>
+              <div class="top-bar-right">
+                <div class="lang-switcher" id="langSwitcherHome">
+                  <span class="lang-switcher-icon material-icons-round">translate</span>
+                  <span class="lang-switcher-label" data-i18n-attr="langLabel">ಕನ್ನಡ</span>
+                  <span class="material-icons-round lang-switcher-arrow">expand_more</span>
+                  <div class="lang-switcher-dropdown">
+                    <div class="lang-drop-item" data-lang="kannada"><span>ಕ</span>ಕನ್ನಡ</div>
+                    <div class="lang-drop-item" data-lang="tamil"><span>த</span>தமிழ்</div>
+                    <div class="lang-drop-item" data-lang="telugu"><span>తె</span>తెలుగు</div>
+                    <div class="lang-drop-item" data-lang="malayalam"><span>മ</span>മലയാളം</div>
+                    <div class="lang-drop-item" data-lang="hindi"><span>हि</span>हिन्दी</div>
+                    <div class="lang-drop-item" data-lang="english"><span>En</span>English</div>
+                  </div>
+                </div>
+                <div class="icon-btn" id="btnNotif"><span class="material-icons-round">notifications_none</span></div>
+              </div>
+            </div>
+            <h1 class="hero-title" data-i18n="heroTitle">Rent any<br>farm equipment.</h1>
+            <p class="hero-sub" data-i18n="heroSub">From farmers near you.</p>
+          </div>
+
+          <div class="trigger-section" data-trigger="search" id="searchSection">
+            <div class="search-bar" id="btnSearch">
+              <span class="material-icons-round search-icon">search</span>
+              <span class="search-text" data-i18n="searchPlaceholder">Speak in Tamil, Telugu or Kannada</span>
+              <div class="mic-btn-small"><span class="material-icons-round">mic</span></div>
+            </div>
+          </div>
+
+          <div class="trigger-section" data-trigger="categories" id="catSection">
+            <h2 class="section-title" data-i18n="categories">Categories</h2>
+            <div class="categories-grid" id="catScroll">
+              <div class="cat-chip" data-cat="landprep">
+                <div class="cat-video-wrap">
+                  <video autoplay muted loop playsinline preload="metadata" aria-label="Land preparation equipment">
+                    <source src="videos/landprep.mp4" type="video/mp4">
+                  </video>
+                  <div class="cat-video-overlay"></div>
+                  <span class="material-icons-round cat-fallback-icon">agriculture</span>
+                </div>
+                <span class="cat-name">Land Prep</span><span class="cat-count">10 items</span>
+              </div>
+              <div class="cat-chip" data-cat="harvesting">
+                <div class="cat-video-wrap">
+                  <video autoplay muted loop playsinline preload="metadata" aria-label="Harvesting equipment">
+                    <source src="videos/harvesting.mp4" type="video/mp4">
+                  </video>
+                  <div class="cat-video-overlay"></div>
+                  <span class="material-icons-round cat-fallback-icon">content_cut</span>
+                </div>
+                <span class="cat-name">Harvesting</span><span class="cat-count">10 items</span>
+              </div>
+              <div class="cat-chip" data-cat="irrigation">
+                <div class="cat-video-wrap">
+                  <video autoplay muted loop playsinline preload="metadata" aria-label="Irrigation equipment">
+                    <source src="videos/irrigation.mp4" type="video/mp4">
+                  </video>
+                  <div class="cat-video-overlay"></div>
+                  <span class="material-icons-round cat-fallback-icon">water_drop</span>
+                </div>
+                <span class="cat-name">Irrigation</span><span class="cat-count">7 items</span>
+              </div>
+              <div class="cat-chip" data-cat="spraying">
+                <div class="cat-video-wrap">
+                  <video autoplay muted loop playsinline preload="metadata" aria-label="Spraying equipment">
+                    <source src="videos/spraying.mp4" type="video/mp4">
+                  </video>
+                  <div class="cat-video-overlay"></div>
+                  <span class="material-icons-round cat-fallback-icon">shower</span>
+                </div>
+                <span class="cat-name">Spraying</span><span class="cat-count">7 items</span>
+              </div>
+              <div class="cat-chip" data-cat="transport">
+                <div class="cat-video-wrap">
+                  <video autoplay muted loop playsinline preload="metadata" aria-label="Transport equipment">
+                    <source src="videos/transport.mp4" type="video/mp4">
+                  </video>
+                  <div class="cat-video-overlay"></div>
+                  <span class="material-icons-round cat-fallback-icon">local_shipping</span>
+                </div>
+                <span class="cat-name">Transport</span><span class="cat-count">4 items</span>
+              </div>
+              <div class="cat-chip" data-cat="drone">
+                <div class="cat-video-wrap">
+                  <video autoplay muted loop playsinline preload="metadata" aria-label="Drone sprayer">
+                    <source src="videos/drone.mp4" type="video/mp4">
+                  </video>
+                  <div class="cat-video-overlay"></div>
+                  <span class="material-icons-round cat-fallback-icon">flight</span>
+                </div>
+                <span class="cat-name">Drone</span><span class="cat-count">1 item</span>
+              </div>
+              <div class="cat-chip" data-cat="sowing">
+                <div class="cat-video-wrap">
+                  <video autoplay muted loop playsinline preload="metadata" aria-label="Sowing equipment">
+                    <source src="videos/sowing.mp4" type="video/mp4">
+                  </video>
+                  <div class="cat-video-overlay"></div>
+                  <span class="material-icons-round cat-fallback-icon">grass</span>
+                </div>
+                <span class="cat-name">Sowing</span><span class="cat-count">10 items</span>
+              </div>
+              <div class="cat-chip" data-cat="horticulture">
+                <div class="cat-video-wrap">
+                  <video autoplay muted loop playsinline preload="metadata" aria-label="Horticulture equipment">
+                    <source src="videos/horticulture.mp4" type="video/mp4">
+                  </video>
+                  <div class="cat-video-overlay"></div>
+                  <span class="material-icons-round cat-fallback-icon">park</span>
+                </div>
+                <span class="cat-name">Horticulture</span><span class="cat-count">6 items</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trigger-section" data-trigger="featured" id="featuredSection">
+            <div class="section-header">
+              <h2 class="section-title" data-i18n="nearbyEquipment">Nearby Equipment</h2>
+              <div class="ai-badge"><span class="material-icons-round">auto_awesome</span><span data-i18n="aiPowered">AI POWERED</span></div>
+            </div>
+            <div class="equipment-card glass-card" id="eq1">
+              <div class="eq-image eq-video-image">
+                <video autoplay muted loop playsinline preload="metadata" aria-label="Combine Harvester">
+                  <source src="videos/harvesting.mp4" type="video/mp4">
+                </video>
+                <div class="eq-video-overlay"></div>
+                <span class="material-icons-round eq-fallback-icon">content_cut</span>
+              </div>
+              <div class="eq-details">
+                <div class="eq-top-row"><span class="eq-name">Combine Harvester</span><span class="grade-badge grade-a"><span class="grade-dot">A</span>Excellent</span></div>
+                <span class="eq-meta">Murugan S. | 3.2 km</span>
+                <div class="eq-bottom-row"><span class="price-tag"><span class="price-value">&#8377;3,500</span><span class="price-unit">/acre</span></span><span class="rating"><span class="material-icons-round">star</span>4.8</span></div>
+              </div>
+            </div>
+            <div class="equipment-card glass-card" id="eq2">
+              <div class="eq-image eq-video-image">
+                <video autoplay muted loop playsinline preload="metadata" aria-label="Tractor 55 HP">
+                  <source src="videos/landprep.mp4" type="video/mp4">
+                </video>
+                <div class="eq-video-overlay"></div>
+                <span class="material-icons-round eq-fallback-icon">agriculture</span>
+              </div>
+              <div class="eq-details">
+                <div class="eq-top-row"><span class="eq-name">Tractor 55 HP</span><span class="grade-badge grade-a"><span class="grade-dot">A</span>Excellent</span></div>
+                <span class="eq-meta">Ramasamy K. | 5.1 km</span>
+                <div class="eq-bottom-row"><span class="price-tag"><span class="price-value">&#8377;1,800</span><span class="price-unit">/day</span></span><span class="rating"><span class="material-icons-round">star</span>4.6</span></div>
+              </div>
+            </div>
+            <div class="equipment-card glass-card" id="eq3">
+              <div class="eq-image eq-video-image">
+                <video autoplay muted loop playsinline preload="metadata" aria-label="Drone Sprayer">
+                  <source src="videos/drone.mp4" type="video/mp4">
+                </video>
+                <div class="eq-video-overlay"></div>
+                <span class="material-icons-round eq-fallback-icon">flight</span>
+              </div>
+              <div class="eq-details">
+                <div class="eq-top-row"><span class="eq-name">Drone Sprayer</span><span class="grade-badge grade-a"><span class="grade-dot">A</span>Excellent</span></div>
+                <span class="eq-meta">Karthik R. | 8.7 km</span>
+                <div class="eq-bottom-row"><span class="price-tag"><span class="price-value">&#8377;2,000</span><span class="price-unit">/acre</span></span><span class="rating"><span class="material-icons-round">star</span>4.9</span></div>
+              </div>
+            </div>
+            <div class="equipment-card glass-card" id="eq4">
+              <div class="eq-image eq-video-image">
+                <video autoplay muted loop playsinline preload="metadata" aria-label="Rice Transplanter">
+                  <source src="videos/sowing.mp4" type="video/mp4">
+                </video>
+                <div class="eq-video-overlay"></div>
+                <span class="material-icons-round eq-fallback-icon">grass</span>
+              </div>
+              <div class="eq-details">
+                <div class="eq-top-row"><span class="eq-name">Rice Transplanter 8-row</span><span class="grade-badge grade-b"><span class="grade-dot">B</span>Good</span></div>
+                <span class="eq-meta">Lakshmi P. | 4.5 km</span>
+                <div class="eq-bottom-row"><span class="price-tag"><span class="price-value">&#8377;2,800</span><span class="price-unit">/day</span></span><span class="rating"><span class="material-icons-round">star</span>4.3</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="trigger-section" data-trigger="cta" id="ctaSection">
+            <div class="voice-cta" id="btnVoiceCTA">
+              <div class="cta-mic-icon"><span class="material-icons-round">mic</span></div>
+              <h2 class="cta-title" data-i18n="ctaTitle">Try AI Voice Match</h2>
+              <p class="cta-desc" data-i18n="ctaDesc">Speak what you need in your language.<br>Gemini AI finds the best match instantly.</p>
+              <div class="ai-badge"><span class="material-icons-round">auto_awesome</span><span data-i18n="poweredByGemini">POWERED BY GEMINI</span></div>
+            </div>
+          </div>
+
+          <!-- Agronomist AI FAB -->
+          <div class="agro-fab" id="btnAgroAI" tabindex="0">
+            <span class="material-icons-round">eco</span>
+            <span class="agro-fab-label" data-i18n="agroFab">Crop AI</span>
+          </div>
+
+          <div style="height: 100px;"></div>
+        </div>
+
+        <div class="bottom-nav" id="bottomNav">
+          <div class="nav-item active" data-nav="home"><span class="material-icons-round">home</span><span class="nav-label" data-i18n="navHome">Home</span></div>
+          <div class="nav-item" data-nav="search"><span class="material-icons-round">search</span><span class="nav-label" data-i18n="navSearch">Search</span></div>
+          <div class="nav-item" data-nav="bookings"><span class="material-icons-round">calendar_today</span><span class="nav-label" data-i18n="navBookings">Bookings</span></div>
+          <div class="nav-item" data-nav="profile"><span class="material-icons-round">person</span><span class="nav-label" data-i18n="navProfile">Profile</span></div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════ -->
+      <!-- SCREEN 3: AI VOICE MATCH       -->
+      <!-- ═══════════════════════════════ -->
+      <div id="screen-voice" class="screen">
+        <div class="screen-content voice-screen">
+          <div class="voice-top-bar">
+            <div class="icon-btn" id="btnVoiceBack"><span class="material-icons-round">arrow_back</span></div>
+            <span class="voice-title" data-i18n="voiceMatchTitle">AI Voice Match</span>
+            <div class="ai-badge"><span class="material-icons-round">auto_awesome</span>GEMINI</div>
+          </div>
+          <div class="voice-mic-area" id="voiceMicArea">
+            <div class="voice-status" id="voiceStatus">
+              <span class="voice-status-tamil" data-i18n="voicePrompt">என்ன வேண்டும்?</span>
+              <span class="voice-status-en" data-i18n="voicePromptEn">What do you need?</span>
+            </div>
+            <div class="ripple-container" id="rippleContainer">
+              <div class="ripple-ring r1"></div>
+              <div class="ripple-ring r2"></div>
+              <div class="ripple-ring r3"></div>
+              <div class="mic-button" id="btnMic"><span class="material-icons-round">mic</span></div>
+            </div>
+            <div class="voice-instruction" id="voiceInstruction" data-i18n="voiceInstruction">Tap the mic and speak</div>
+            <div class="lang-chips">
+              <span class="lang-chip" data-lang="tamil">Tamil</span>
+              <span class="lang-chip" data-lang="telugu">Telugu</span>
+              <span class="lang-chip" data-lang="kannada">Kannada</span>
+            </div>
+            <!-- Test fallback for browser mic issues -->
+            <div id="testInputArea" style="display:none; margin-top:20px; width:100%; max-width:300px;">
+              <input type="text" id="testVoiceInput" placeholder="Type here for testing..." style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--gold); background:transparent; color:#fff; font-size:14px; margin-bottom:10px;">
+              <button id="btnTestVoiceSubmit" class="btn-gold" style="width:100%; padding:8px;">Test AI</button>
+            </div>
+          </div>
+          <div class="voice-results" id="voiceResults">
+            <div class="glass-card glow gemini-card">
+              <div class="gemini-header"><span class="material-icons-round">auto_awesome</span><span>Gemini AI Analysis</span></div>
+              <p class="gemini-text">Understood: Paddy harvesting for 5 acres<br>Best match: Combine Harvester (handles 5 acres in ~4 hours)<br>Season: Kharif &mdash; peak availability in your district</p>
+            </div>
+            <div class="match-card glass-card" data-delay="0">
+              <div class="match-top">
+                <div class="match-img"><span class="material-icons-round">content_cut</span></div>
+                <div class="match-info">
+                  <div class="match-name-row"><span class="match-name">Combine Harvester</span><div class="ai-badge small"><span class="material-icons-round">auto_awesome</span>AI MATCH</div></div>
+                  <span class="match-meta">Murugan S. | 3.2 km</span>
+                </div>
+              </div>
+              <div class="match-mid"><span class="price-tag"><span class="price-value">&#8377;3,500</span><span class="price-unit">/acre</span></span><span class="grade-badge grade-a"><span class="grade-dot">A</span>Excellent</span></div>
+              <div class="match-score-row"><span class="score-label">Match Score</span><span class="score-value">97%</span></div>
+              <div class="score-bar"><div class="score-fill" style="width:97%"></div></div>
+              <button class="btn-gold btn-book">Book Now</button>
+            </div>
+            <div class="match-card glass-card" data-delay="150">
+              <div class="match-top">
+                <div class="match-img"><span class="material-icons-round">content_cut</span></div>
+                <div class="match-info">
+                  <div class="match-name-row"><span class="match-name">Paddy Harvester</span><div class="ai-badge small"><span class="material-icons-round">auto_awesome</span>AI MATCH</div></div>
+                  <span class="match-meta">Selvam R. | 6.8 km</span>
+                </div>
+              </div>
+              <div class="match-mid"><span class="price-tag"><span class="price-value">&#8377;3,000</span><span class="price-unit">/acre</span></span><span class="grade-badge grade-b"><span class="grade-dot">B</span>Good</span></div>
+              <div class="match-score-row"><span class="score-label">Match Score</span><span class="score-value">89%</span></div>
+              <div class="score-bar"><div class="score-fill" style="width:89%"></div></div>
+              <button class="btn-gold btn-book">Book Now</button>
+            </div>
+            <div class="match-card glass-card" data-delay="300">
+              <div class="match-top">
+                <div class="match-img"><span class="material-icons-round">agriculture</span></div>
+                <div class="match-info">
+                  <div class="match-name-row"><span class="match-name">Reaper Binder</span><div class="ai-badge small"><span class="material-icons-round">auto_awesome</span>AI MATCH</div></div>
+                  <span class="match-meta">Anbu K. | 9.1 km</span>
+                </div>
+              </div>
+              <div class="match-mid"><span class="price-tag"><span class="price-value">&#8377;1,400</span><span class="price-unit">/day</span></span><span class="grade-badge grade-a"><span class="grade-dot">A</span>Excellent</span></div>
+              <div class="match-score-row"><span class="score-label">Match Score</span><span class="score-value">72%</span></div>
+              <div class="score-bar"><div class="score-fill" style="width:72%"></div></div>
+              <button class="btn-gold btn-book">Book Now</button>
+            </div>
+            <button class="btn-search-again" id="btnSearchAgain"><span class="material-icons-round">mic</span>Search again</button>
+            <div style="height: 40px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════ -->
+      <!-- SCREEN 4: EQUIPMENT DETAIL     -->
+      <!-- ═══════════════════════════════ -->
+      <div id="screen-detail" class="screen">
+        <div class="detail-scroll">
+          <div class="detail-hero">
+            <div class="detail-hero-icon"><span class="material-icons-round">content_cut</span></div>
+            <div class="detail-hero-gradient"></div>
+            <div class="icon-btn detail-back" id="btnDetailBack"><span class="material-icons-round">arrow_back</span></div>
+          </div>
+          <div class="detail-content">
+            <div class="detail-name-row"><h1 class="detail-name">Combine Harvester</h1><span class="grade-badge grade-a"><span class="grade-dot">A</span>Excellent</span></div>
+            <div class="detail-chips"><span class="category-chip">Harvesting</span><div class="ai-badge"><span class="material-icons-round">auto_awesome</span>AI VERIFIED</div></div>
+            <div class="glass-card owner-card">
+              <div class="owner-avatar"><span class="material-icons-round">person</span></div>
+              <div class="owner-info">
+                <span class="owner-name">Murugan Sivakumar</span>
+                <div class="owner-badges"><span class="rating"><span class="material-icons-round">star</span>4.8</span><span class="verified-badge"><span class="material-icons-round">verified</span>Aadhaar Verified</span></div>
+              </div>
+            </div>
+            <div class="glass-card glow pricing-card">
+              <h3 class="card-title">Pricing</h3>
+              <div class="pricing-row">
+                <div class="price-col"><span class="price-label">Per Day</span><span class="price-big">&#8377;2,500</span></div>
+                <div class="price-divider"></div>
+                <div class="price-col"><span class="price-label">Half Day</span><span class="price-big">&#8377;1,500</span></div>
+                <div class="price-divider"></div>
+                <div class="price-col"><span class="price-label">Per Acre</span><span class="price-big">&#8377;3,500</span></div>
+              </div>
+            </div>
+            <h3 class="card-title" style="margin-top:20px;">This Week</h3>
+            <div class="availability-row">
+              <div class="day-slot available"><span class="day-name">Mon</span><span class="material-icons-round">check_circle_outline</span></div>
+              <div class="day-slot available"><span class="day-name">Tue</span><span class="material-icons-round">check_circle_outline</span></div>
+              <div class="day-slot booked"><span class="day-name">Wed</span><span class="material-icons-round">block</span></div>
+              <div class="day-slot booked"><span class="day-name">Thu</span><span class="material-icons-round">block</span></div>
+              <div class="day-slot available"><span class="day-name">Fri</span><span class="material-icons-round">check_circle_outline</span></div>
+              <div class="day-slot available"><span class="day-name">Sat</span><span class="material-icons-round">check_circle_outline</span></div>
+              <div class="day-slot available"><span class="day-name">Sun</span><span class="material-icons-round">check_circle_outline</span></div>
+            </div>
+            <div class="glass-card specs-card">
+              <h3 class="card-title">Specifications</h3>
+              <div class="spec-row"><span class="spec-label">Brand</span><span class="spec-value">CLAAS</span></div>
+              <div class="spec-row"><span class="spec-label">Year</span><span class="spec-value">2022</span></div>
+              <div class="spec-row"><span class="spec-label">HP</span><span class="spec-value">75 HP</span></div>
+              <div class="spec-row"><span class="spec-label">Cutting Width</span><span class="spec-value">14 ft</span></div>
+              <div class="spec-row"><span class="spec-label">Total Rentals</span><span class="spec-value">47</span></div>
+              <div class="spec-row"><span class="spec-label">District</span><span class="spec-value">Thanjavur</span></div>
+            </div>
+            <button class="btn-gold btn-full" id="btnBookNow" data-i18n="bookNow">Book Now</button>
+            <button class="btn-outlined btn-full" id="btnChatOwner"><span class="material-icons-round">chat_bubble_outline</span><span data-i18n="chatWithOwner">Chat with Owner</span></button>
+            <div style="height: 40px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════ -->
+      <!-- SCREEN 5: BOOKINGS             -->
+      <!-- ═══════════════════════════════ -->
+      <div id="screen-bookings" class="screen">
+        <div class="screen-content bookings-screen">
+          <div class="screen-top-bar">
+            <div class="icon-btn" id="btnBookingsBack"><span class="material-icons-round">arrow_back</span></div>
+            <span class="screen-bar-title" data-i18n="myBookings">My Bookings</span>
+            <div style="width:40px;"></div>
+          </div>
+
+          <!-- Active Booking -->
+          <div class="booking-section">
+            <h3 class="section-title-sm" data-i18n="active">Active</h3>
+            <div class="glass-card glow booking-card">
+              <div class="booking-header">
+                <div class="booking-status active-status"><span class="material-icons-round">radio_button_checked</span>Active</div>
+                <span class="booking-id">#KR-2026-0047</span>
+              </div>
+              <div class="booking-eq-row">
+                <div class="booking-eq-icon"><span class="material-icons-round">content_cut</span></div>
+                <div class="booking-eq-info">
+                  <span class="booking-eq-name">Combine Harvester</span>
+                  <span class="booking-eq-owner">Owner: Murugan S.</span>
+                </div>
+                <div class="booking-eq-price"><span class="price-value">&#8377;7,000</span></div>
+              </div>
+              <div class="booking-dates">
+                <div class="booking-date-item"><span class="material-icons-round">event</span><span>Apr 20 - Apr 21, 2026</span></div>
+                <div class="booking-date-item"><span class="material-icons-round">landscape</span><span>5 acres | Paddy</span></div>
+              </div>
+              <div class="booking-actions">
+                <button class="btn-gold btn-sm" data-i18n="trackEquipment">Track Equipment</button>
+                <button class="btn-outlined-sm" data-i18n="contactOwner">Contact Owner</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Upcoming -->
+          <div class="booking-section">
+            <h3 class="section-title-sm" data-i18n="upcoming">Upcoming</h3>
+            <div class="glass-card booking-card">
+              <div class="booking-header">
+                <div class="booking-status upcoming-status"><span class="material-icons-round">schedule</span>Confirmed</div>
+                <span class="booking-id">#KR-2026-0052</span>
+              </div>
+              <div class="booking-eq-row">
+                <div class="booking-eq-icon"><span class="material-icons-round">agriculture</span></div>
+                <div class="booking-eq-info">
+                  <span class="booking-eq-name">Tractor 55 HP</span>
+                  <span class="booking-eq-owner">Owner: Ramasamy K.</span>
+                </div>
+                <div class="booking-eq-price"><span class="price-value">&#8377;3,600</span></div>
+              </div>
+              <div class="booking-dates">
+                <div class="booking-date-item"><span class="material-icons-round">event</span><span>Apr 25 - Apr 26, 2026</span></div>
+                <div class="booking-date-item"><span class="material-icons-round">landscape</span><span>3 acres | Land prep</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Completed -->
+          <div class="booking-section">
+            <h3 class="section-title-sm">Completed</h3>
+            <div class="glass-card booking-card completed">
+              <div class="booking-header">
+                <div class="booking-status completed-status"><span class="material-icons-round">check_circle</span>Completed</div>
+                <span class="booking-id">#KR-2026-0031</span>
+              </div>
+              <div class="booking-eq-row">
+                <div class="booking-eq-icon"><span class="material-icons-round">water_drop</span></div>
+                <div class="booking-eq-info">
+                  <span class="booking-eq-name">Drip Irrigation Set</span>
+                  <span class="booking-eq-owner">Owner: Selvam R.</span>
+                </div>
+                <div class="booking-eq-price"><span class="price-value">&#8377;2,400</span></div>
+              </div>
+              <div class="booking-dates">
+                <div class="booking-date-item"><span class="material-icons-round">event</span><span>Apr 10 - Apr 12, 2026</span></div>
+              </div>
+              <div class="booking-rating-row">
+                <span class="booking-rating-label">Your Rating</span>
+                <div class="booking-stars">
+                  <span class="material-icons-round star-filled">star</span>
+                  <span class="material-icons-round star-filled">star</span>
+                  <span class="material-icons-round star-filled">star</span>
+                  <span class="material-icons-round star-filled">star</span>
+                  <span class="material-icons-round star-filled">star</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="height: 40px;"></div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════ -->
+      <!-- SCREEN 6: UPLOAD EQUIPMENT     -->
+      <!-- ═══════════════════════════════ -->
+      <div id="screen-add-equipment" class="screen">
+        <div class="screen-content">
+          <div class="screen-top-bar">
+            <div class="icon-btn" id="btnUploadBack"><span class="material-icons-round">arrow_back</span></div>
+            <span class="screen-bar-title" data-i18n="uploadEquipment">Upload Equipment</span>
+            <div style="width:24px;"></div>
+          </div>
+          
+          <div class="upload-form-container">
+            <!-- Image Uploader -->
+            <div class="upload-image-box">
+              <span class="material-icons-round upload-icon">cloud_upload</span>
+              <span class="upload-text">Tap to upload equipment photo</span>
+              <div class="upload-preview" id="uploadPreview" style="display:none; width: 100%; height: 100%; position: absolute; top:0; left:0; border-radius: var(--r-md); background-size: cover; background-position: center;"></div>
+              <input type="file" id="equipmentPhoto" accept="image/*" style="opacity: 0; position: absolute; top: 0; left: 0; width:100%; height:100%; cursor:pointer;">
+            </div>
+
+            <!-- Form Fields -->
+            <div class="glass-card glow upload-fields">
+              <label class="input-label">Equipment Name (e.g., Tractor 55 HP)</label>
+              <input type="text" class="eq-input" id="eqName" placeholder="Enter name">
+
+              <label class="input-label">Category</label>
+              <select class="eq-input" id="eqCategory">
+                <option value="tractor">Tractor</option>
+                <option value="harvester">Harvester</option>
+                <option value="sprayer">Drone Sprayer</option>
+                <option value="implement">Implement/Attachment</option>
+              </select>
+
+              <label class="input-label">Rental Price (₹)</label>
+              <div style="display:flex; gap:8px;">
+                <input type="number" class="eq-input" id="eqPrice" placeholder="e.g., 1800" style="flex:1;">
+                <select class="eq-input" id="eqPriceUnit" style="width:100px;">
+                  <option value="/day">/day</option>
+                  <option value="/hour">/hour</option>
+                  <option value="/acre">/acre</option>
+                  <option value="/week">/week</option>
+                </select>
+              </div>
+
+              <label class="input-label">Location / Village</label>
+              <input type="text" class="eq-input" id="eqLocation" placeholder="Enter location">
+
+              <label class="input-label">Distance from you (km)</label>
+              <input type="text" class="eq-input" id="eqDistance" placeholder="e.g., 3.5 km">
+            </div>
+
+            <!-- Submit -->
+            <button class="btn-gold btn-continue" style="opacity: 1;" id="btnSubmitUpload">
+              <span class="material-icons-round">publish</span> Post Listing
+            </button>
+            <div style="height: 40px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════ -->
+      <!-- SCREEN 7: OWNER DASHBOARD      -->
+      <!-- ═══════════════════════════════ -->
+      <div id="screen-owner" class="screen">
+        <div class="screen-content owner-screen">
+          <div class="screen-top-bar">
+            <div class="owner-header-avatar"><span class="material-icons-round">person</span></div>
+            <div class="owner-header-text">
+              <span class="owner-header-title" data-i18n="ownerDashboard">Owner Dashboard</span>
+              <span class="owner-header-name" id="ownerHeaderNameDisplay">Murugan Sivakumar</span>
+            </div>
+            <div class="icon-btn" id="btnOwnerSettings"><span class="material-icons-round">settings</span></div>
+          </div>
+
+          <!-- Earnings -->
+          <div class="glass-card glow earnings-card">
+            <span class="earnings-label" data-i18n="thisMonthEarnings">This Month Earnings</span>
+            <span class="earnings-value">&#8377;42,500</span>
+            <div class="earnings-trend"><span class="material-icons-round">trending_up</span><span>+18% from last month</span></div>
+          </div>
+
+          <!-- Stats -->
+          <div class="owner-stats-row">
+            <div class="glass-card owner-stat"><span class="stat-value">5</span><span class="stat-label">Listed</span></div>
+            <div class="glass-card owner-stat"><span class="stat-value">3</span><span class="stat-label">Active</span></div>
+            <div class="glass-card owner-stat"><span class="stat-value">4.8</span><span class="stat-label">Rating</span></div>
+            <div class="glass-card owner-stat"><span class="stat-value">12</span><span class="stat-label">Done</span></div>
+          </div>
+
+          <!-- Incoming Requests -->
+          <h3 class="section-title" style="margin-top:8px;" data-i18n="incomingRequests">Incoming Requests</h3>
+
+          <div class="glass-card request-card">
+            <div class="request-top">
+              <div class="request-avatar"><span class="material-icons-round">person</span></div>
+              <div class="request-info">
+                <span class="request-name">Kumaran P.</span>
+                <span class="request-meta">Combine Harvester | 5 acres, paddy</span>
+              </div>
+              <div class="request-price-col">
+                <span class="price-value">&#8377;7,000</span>
+                <span class="request-dates">Apr 22-23</span>
+              </div>
+            </div>
+            <div class="request-actions">
+              <button class="btn-gold btn-sm">Accept</button>
+              <button class="btn-decline btn-sm">Decline</button>
+            </div>
+          </div>
+
+          <div class="glass-card request-card">
+            <div class="request-top">
+              <div class="request-avatar"><span class="material-icons-round">person</span></div>
+              <div class="request-info">
+                <span class="request-name">Lakshmi S.</span>
+                <span class="request-meta">Tractor 55 HP | 3 acres, land prep</span>
+              </div>
+              <div class="request-price-col">
+                <span class="price-value">&#8377;1,800</span>
+                <span class="request-dates">Apr 25</span>
+              </div>
+            </div>
+            <div class="request-actions">
+              <button class="btn-gold btn-sm">Accept</button>
+              <button class="btn-decline btn-sm">Decline</button>
+            </div>
+          </div>
+
+          <!-- My Equipment Grid -->
+          <h3 class="section-title" style="margin-top:16px;">My Equipment</h3>
+          <div class="owner-eq-grid">
+            <div class="owner-eq-item glass-card">
+              <div class="owner-eq-img eq-video-image">
+                <video autoplay muted loop playsinline preload="metadata" aria-label="Combine Harvester">
+                  <source src="videos/harvesting.mp4" type="video/mp4">
+                </video>
+                <div class="eq-video-overlay"></div>
+                <span class="material-icons-round eq-fallback-icon">content_cut</span>
+              </div>
+              <span class="owner-eq-name">Combine Harvester</span>
+              <div class="owner-eq-badges"><span class="grade-badge grade-a s"><span class="grade-dot s">A</span></span><span class="status-chip active-chip">Active</span></div>
+            </div>
+            <div class="owner-eq-item glass-card">
+              <div class="owner-eq-img eq-video-image">
+                <video autoplay muted loop playsinline preload="metadata" aria-label="Tractor 55 HP">
+                  <source src="videos/landprep.mp4" type="video/mp4">
+                </video>
+                <div class="eq-video-overlay"></div>
+                <span class="material-icons-round eq-fallback-icon">agriculture</span>
+              </div>
+              <span class="owner-eq-name">Tractor 55 HP</span>
+              <div class="owner-eq-badges"><span class="grade-badge grade-a s"><span class="grade-dot s">A</span></span><span class="status-chip active-chip">Active</span></div>
+            </div>
+            <div class="owner-eq-item glass-card">
+              <div class="owner-eq-img eq-video-image">
+                <video autoplay muted loop playsinline preload="metadata" aria-label="Drone Sprayer">
+                  <source src="videos/drone.mp4" type="video/mp4">
+                </video>
+                <div class="eq-video-overlay"></div>
+                <span class="material-icons-round eq-fallback-icon">flight</span>
+              </div>
+              <span class="owner-eq-name">Drone Sprayer</span>
+              <div class="owner-eq-badges"><span class="grade-badge grade-b s"><span class="grade-dot s">B</span></span><span class="status-chip rented-chip">Rented</span></div>
+            </div>
+            <div class="owner-eq-item glass-card">
+              <div class="owner-eq-img eq-video-image">
+                <video autoplay muted loop playsinline preload="metadata" aria-label="Rice Transplanter">
+                  <source src="videos/sowing.mp4" type="video/mp4">
+                </video>
+                <div class="eq-video-overlay"></div>
+                <span class="material-icons-round eq-fallback-icon">grass</span>
+              </div>
+              <span class="owner-eq-name">Rice Transplanter</span>
+              <div class="owner-eq-badges"><span class="grade-badge grade-b s"><span class="grade-dot s">B</span></span><span class="status-chip active-chip">Active</span></div>
+            </div>
+          </div>
+
+          <div class="owner-fab" id="btnAddEquipment"><span class="material-icons-round">add</span>Add Equipment</div>
+          <div style="height: 40px;"></div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════ -->
+      <!-- SCREEN 7: PROFILE              -->
+      <!-- ═══════════════════════════════ -->
+      <div id="screen-profile" class="screen">
+        <div class="screen-content profile-screen">
+          <div class="screen-top-bar">
+            <div class="icon-btn" id="btnProfileBack"><span class="material-icons-round">arrow_back</span></div>
+            <span class="screen-bar-title" data-i18n="profile">Profile</span>
+            <div class="icon-btn" id="btnEditProfile"><span class="material-icons-round">edit</span></div>
+          </div>
+
+          <!-- Profile top -->
+          <div class="profile-hero">
+            <div class="profile-avatar" id="profileAvatarWrap" style="position:relative;cursor:pointer;" title="Change photo">
+              <span class="material-icons-round" id="profileAvatarIcon">person</span>
+              <img id="profileAvatarImg" src="" alt="Profile" style="display:none;width:100%;height:100%;object-fit:cover;border-radius:24px;position:absolute;top:0;left:0;">
+              <div style="position:absolute;bottom:-6px;right:-6px;width:26px;height:26px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.3);">
+                <span class="material-icons-round" style="font-size:14px;color:var(--bg-primary);">camera_alt</span>
+              </div>
+              <input type="file" id="profilePicInput" accept="image/*" capture="user" style="display:none;">
+            </div>
+            <h2 class="profile-name" id="profileNameDisplay">Kumaran Palanisamy</h2>
+            <span class="profile-phone" id="profilePhoneDisplay">+91 98765 43210</span>
+            <div class="profile-badges">
+              <span class="verified-badge"><span class="material-icons-round">verified</span>Aadhaar Verified</span>
+              <span class="profile-role-chip">Renter</span>
+            </div>
+          </div>
+
+          <!-- Profile stats -->
+          <div class="glass-card glow profile-stats-card">
+            <div class="stat-item"><span class="stat-value">14</span><span class="stat-label">Bookings</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat-item"><span class="stat-value">4.9</span><span class="stat-label">Rating</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat-item"><span class="stat-value">&#8377;28K</span><span class="stat-label">Spent</span></div>
+          </div>
+
+          <!-- Settings list -->
+          <div class="profile-menu">
+            <div class="profile-menu-item" id="btnSwitchOwner">
+              <span class="material-icons-round">swap_horiz</span>
+              <span class="menu-label" data-i18n="switchToOwner">Switch to Owner Dashboard</span>
+              <span class="material-icons-round menu-arrow">chevron_right</span>
+            </div>
+            <div class="profile-menu-item">
+              <span class="material-icons-round">language</span>
+              <span class="menu-label">Language: Tamil</span>
+              <span class="material-icons-round menu-arrow">chevron_right</span>
+            </div>
+            <div class="profile-menu-item" id="btnProfileUpload">
+              <span class="material-icons-round">add_photo_alternate</span>
+              <span class="menu-label">Upload Equipment</span>
+              <span class="material-icons-round menu-arrow">chevron_right</span>
+            </div>
+            <div class="profile-menu-item">
+              <span class="material-icons-round">location_on</span>
+              <span class="menu-label">District: Thanjavur</span>
+              <span class="material-icons-round menu-arrow">chevron_right</span>
+            </div>
+            <div class="profile-menu-item">
+              <span class="material-icons-round">notifications_none</span>
+              <span class="menu-label">Notifications</span>
+              <span class="material-icons-round menu-arrow">chevron_right</span>
+            </div>
+            <div class="profile-menu-item">
+              <span class="material-icons-round">help_outline</span>
+              <span class="menu-label">Help & Support</span>
+              <span class="material-icons-round menu-arrow">chevron_right</span>
+            </div>
+            <div class="profile-menu-item">
+              <span class="material-icons-round">info_outline</span>
+              <span class="menu-label">About KrishiRent AI</span>
+              <span class="material-icons-round menu-arrow">chevron_right</span>
+            </div>
+          </div>
+
+          <div class="profile-footer">
+            <span class="profile-version">KrishiRent AI v1.0.0</span>
+            <span class="profile-hackathon">Google AI Solutions Hackathon 2026</span>
+          </div>
+          <div style="height: 40px;"></div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════ -->
+      <!-- SCREEN 8: CATEGORY EQUIPMENT LIST  -->
+      <!-- ═══════════════════════════════════ -->
+      <div id="screen-category" class="screen">
+        <div class="screen-content category-screen">
+          <div class="screen-top-bar">
+            <div class="icon-btn" id="btnCatBack"><span class="material-icons-round">arrow_back</span></div>
+            <span class="screen-bar-title" id="catScreenTitle">Land Prep</span>
+            <div class="cat-header-icon" id="catHeaderIcon"><span class="material-icons-round">agriculture</span></div>
+          </div>
+
+          <!-- Category filter chips (horizontal scroll) -->
+          <div class="cat-filter-row" id="catFilterRow">
+            <div class="cat-filter-chip active" data-filter="landprep"><span class="material-icons-round">agriculture</span>Land Prep</div>
+            <div class="cat-filter-chip" data-filter="harvesting"><span class="material-icons-round">content_cut</span>Harvesting</div>
+            <div class="cat-filter-chip" data-filter="irrigation"><span class="material-icons-round">water_drop</span>Irrigation</div>
+            <div class="cat-filter-chip" data-filter="spraying"><span class="material-icons-round">shower</span>Spraying</div>
+            <div class="cat-filter-chip" data-filter="transport"><span class="material-icons-round">local_shipping</span>Transport</div>
+            <div class="cat-filter-chip" data-filter="drone"><span class="material-icons-round">flight</span>Drone</div>
+            <div class="cat-filter-chip" data-filter="sowing"><span class="material-icons-round">grass</span>Sowing</div>
+            <div class="cat-filter-chip" data-filter="horticulture"><span class="material-icons-round">park</span>Horticulture</div>
+          </div>
+
+          <!-- Equipment count -->
+          <div class="cat-results-header">
+            <span class="cat-results-count" id="catResultsCount">10 equipment found</span>
+            <div class="ai-badge"><span class="material-icons-round">auto_awesome</span><span data-i18n="aiPowered">AI POWERED</span></div>
+          </div>
+
+          <!-- Dynamic equipment list -->
+          <div class="cat-equipment-list" id="catEquipmentList">
+            <!-- populated by JS -->
+          </div>
+
+          <div style="height: 40px;"></div>
+        </div>
+      </div>
+
+      <!-- Edit Profile Modal -->
+      <div id="modal-edit-profile" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:9999;background:rgba(0,0,0,0.6);align-items:center;justify-content:center;opacity:0;transition:opacity 0.3s ease;">
+        <div class="glass-card" style="width:300px;padding:24px;display:flex;flex-direction:column;gap:16px;transform:translateY(20px);transition:transform 0.3s ease;">
+          <h3 style="font-family:var(--font-heading);color:var(--gold);margin:0;font-size:18px;">Edit Profile</h3>
+
+          <!-- Photo picker -->
+          <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
+            <div id="modalAvatarPreview" style="width:72px;height:72px;border-radius:20px;border:2px solid var(--gold);background:var(--bg-card);display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer;position:relative;">
+              <span class="material-icons-round" id="modalAvatarIcon" style="font-size:34px;color:var(--gold);">person</span>
+              <img id="modalAvatarImg" src="" alt="" style="display:none;width:100%;height:100%;object-fit:cover;position:absolute;top:0;left:0;">
+            </div>
+            <button id="btnPickProfilePic" class="btn-outlined-sm" style="font-size:11px;padding:6px 12px;display:flex;align-items:center;gap:4px;">
+              <span class="material-icons-round" style="font-size:14px;">camera_alt</span> Change Photo
+            </button>
+          </div>
+          
+          <div style="display:flex;flex-direction:column;gap:6px;">
+            <label style="font-family:var(--font-body);font-size:12px;color:var(--text-secondary);">Full Name</label>
+            <input type="text" id="editProfileName" class="auth-input" placeholder="Your Name" style="width:100%">
+          </div>
+          
+          <div style="display:flex;flex-direction:column;gap:6px;">
+            <label style="font-family:var(--font-body);font-size:12px;color:var(--text-secondary);">Phone Number</label>
+            <input type="text" id="editProfilePhone" class="auth-input" placeholder="Your Phone" style="width:100%">
+          </div>
+          
+          <div style="display:flex;gap:12px;margin-top:8px;">
+            <button id="btnCancelEditProfile" class="btn-outlined-sm" style="flex:1;border-color:rgba(255,255,255,0.2);color:var(--text-secondary);">Cancel</button>
+            <button id="btnSaveProfile" class="btn-gold" style="flex:1;">Save</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════ -->
+      <!-- SCREEN: AGRONOMIST AI           -->
+      <!-- ═══════════════════════════════ -->
+      <div id="screen-agro" class="screen">
+        <div class="screen-content agro-screen">
+          <div class="screen-top-bar">
+            <div class="icon-btn" id="btnAgroBack" tabindex="0"><span class="material-icons-round">arrow_back</span></div>
+            <span class="screen-bar-title" data-i18n="agroTitle">KrishiRent AI Agronomist</span>
+            <div class="ai-badge"><span class="material-icons-round">auto_awesome</span>GEMINI</div>
+          </div>
+
+          <!-- Upload Area -->
+          <div class="agro-upload-area" id="agroUploadArea" tabindex="0">
+            <input type="file" id="agroFileInput" accept="image/*" capture="environment" multiple style="display:none;">
+            <div class="agro-upload-icon" id="agroUploadIcon">
+              <span class="material-icons-round">add_a_photo</span>
+            </div>
+            <div class="agro-upload-text" data-i18n="agroUploadText">Upload or capture a photo of your crop, leaf, soil, or farm</div>
+            <div class="agro-upload-sub">JPG, PNG • Multiple photos supported</div>
+          </div>
+
+          <!-- Image Thumbnails Strip -->
+          <div class="agro-thumbs-strip" id="agroThumbsStrip" style="display:none;">
+            <div class="agro-thumbs-scroll" id="agroThumbsScroll"></div>
+            <button class="agro-add-more-btn" id="btnAgroAddMore" tabindex="0">
+              <span class="material-icons-round">add_photo_alternate</span>
+            </button>
+            <button class="btn-outlined-sm agro-clear-btn" id="btnAgroClearAll" tabindex="0">
+              <span class="material-icons-round" style="font-size:14px;">delete_sweep</span> Clear All
+            </button>
+          </div>
+
+          <!-- Question Input -->
+          <div class="agro-question-area">
+            <label class="agro-label" data-i18n="agroAskLabel">Ask anything about your crop or farm</label>
+            <div class="agro-input-row">
+              <input type="text" id="agroQuestion" class="agro-input" placeholder="e.g. Is this leaf diseased? When to harvest?" data-i18n-placeholder="agroPlaceholder" tabindex="0">
+              <button class="agro-send-btn" id="btnAgroAsk" tabindex="0"><span class="material-icons-round">send</span></button>
+            </div>
+            <div class="agro-quick-chips">
+              <span class="agro-chip" tabindex="0" data-q="Is this crop healthy or diseased?">🩺 Disease?</span>
+              <span class="agro-chip" tabindex="0" data-q="When will this crop be ready for harvest?">🌾 Harvest?</span>
+              <span class="agro-chip" tabindex="0" data-q="Which crops are best for this type of soil?">🌱 Best Crop?</span>
+              <span class="agro-chip" tabindex="0" data-q="What fertilizer should I use for this crop?">💧 Fertilizer?</span>
+              <span class="agro-chip" tabindex="0" data-q="What pests might attack this crop and how to prevent?">🐛 Pests?</span>
+            </div>
+          </div>
+
+          <!-- AI Response Area -->
+          <div class="agro-response-area" id="agroResponseArea" style="display:none;">
+            <div class="agro-response-header">
+              <span class="material-icons-round" style="color:var(--gold);">auto_awesome</span>
+              <span data-i18n="agroResponseTitle">AI Agronomist Response</span>
+              <button class="agro-tts-btn" id="btnAgroTTS" tabindex="0" title="Read aloud"><span class="material-icons-round">volume_up</span></button>
+            </div>
+            <div class="agro-response-body" id="agroResponseBody"></div>
+            <!-- Try Again Bar -->
+            <div class="agro-again-bar">
+              <span class="agro-again-label">Not satisfied? Upload more photos for a better analysis</span>
+              <button class="agro-again-btn" id="btnAgroAgain" tabindex="0">
+                <span class="material-icons-round">add_photo_alternate</span> Add Photo
+              </button>
+            </div>
+          </div>
+
+          <!-- Loading State -->
+          <div class="agro-loading" id="agroLoading" style="display:none;">
+            <div class="agro-pulse"></div>
+            <span data-i18n="agroAnalyzing">Gemini is analyzing your crop...</span>
+          </div>
+
+          <div style="height:40px;"></div>
+        </div>
+      </div>
+
+      <!-- Google Identity Services -->
+      <script src="https://accounts.google.com/gsi/client" async defer></script>
+      <script>
+        // Store the client ID globally
+        window.googleClientId = "1026590621892-62a5h4jvajhlpr2d63o38ut67ae7apbi.apps.googleusercontent.com";
+      </script>
+
+      <script src="app.js?v=20260426_hotfix_auth12"></script>
+    </div>
+  </div>
+  <link rel="stylesheet" href="voice-control.css?v=2">
+  <script src="voice-control.js?v=2"></script>
+  <script src="offline-mode.js?v=1"></script>
+</body>
+</html>
